@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+  <!-- card -->
+  <rect x="1.5" y="1.5" width="11" height="13" rx="1.5" fill="#f6f5f4" stroke="#77767b"/>
+  <rect x="2" y="13" width="10" height="1" fill="#deddda"/>
+  <!-- list rows -->
+  <rect x="3" y="4" width="2" height="2" rx="0.5" fill="#3584e4"/>
+  <rect x="6" y="4" width="5" height="2" rx="0.5" fill="#9a9996"/>
+  <rect x="3" y="7" width="2" height="2" rx="0.5" fill="#3584e4"/>
+  <rect x="6" y="7" width="5" height="2" rx="0.5" fill="#9a9996"/>
+  <rect x="3" y="10" width="2" height="2" rx="0.5" fill="#3584e4"/>
+  <rect x="6" y="10" width="3" height="2" rx="0.5" fill="#9a9996"/>
+  <!-- pencil -->
+  <g transform="translate(8.5 14.5) rotate(-45)">
+    <path d="M0 0 L2.5 -1.5 H9 V1.5 H2.5 Z" fill="#3d3846"/>
+    <path d="M0.9 -0.55 L2.5 -1.5 V1.5 L0.9 0.55 Z" fill="#deddda"/>
+    <rect x="2.5" y="-1.5" width="5" height="1.5" fill="#f6d32d"/>
+    <rect x="2.5" y="0" width="5" height="1.5" fill="#e5a50a"/>
+    <rect x="7.5" y="-1.5" width="1.5" height="3" fill="#f66151"/>
+    <path d="M0 0 L2.5 -1.5 H9 V1.5 H2.5 Z" fill="none" stroke="#3d3846" stroke-width="0.5" stroke-linejoin="round"/>
+  </g>
+</svg>
