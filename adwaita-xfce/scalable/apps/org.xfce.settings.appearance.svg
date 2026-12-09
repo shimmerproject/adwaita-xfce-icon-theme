@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <!-- frame gradient taken from org.xfce.ScreenSaver.svg -->
+    <linearGradient id="stand" x1="1118.7346" y1="283.53955" x2="1118.7346" y2="233.40434" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#d2d8dc"/>
+      <stop offset="1" stop-color="#758087"/>
+    </linearGradient>
+    <clipPath id="win"><rect x="26" y="27" width="76" height="50" rx="4"/></clipPath>
+    <clipPath id="darkhalf"><path d="M84 18H114V86H44z"/></clipPath>
+  </defs>
+
+  <!-- stand (from org.xfce.ScreenSaver.svg) -->
+  <path d="m 1084,61.125 a 27.159795,27.159795 0 0 0 -27.0625,24.900391 l -16,191.999999 A 27.159795,27.159795 0 0 0 1068,307.4375 h 48 48 a 27.159795,27.159795 0 0 0 27.0625,-29.41211 l -16,-191.999999 A 27.159795,27.159795 0 0 0 1148,61.125 h -32 z" fill="#a7b0b7" transform="matrix(0.29272427,0,0,0.25983253,-262.68029,36.117737)"/>
+  <path d="m 1084,61.125 a 27.159795,27.159795 0 0 0 -27.0625,24.900391 l -16,191.999999 A 27.159795,27.159795 0 0 0 1068,307.4375 h 48 48 a 27.159795,27.159795 0 0 0 27.0625,-29.41211 l -16,-191.999999 A 27.159795,27.159795 0 0 0 1148,61.125 h -32 z" fill="url(#stand)" transform="matrix(0.29272427,0,0,0.25983253,-262.68029,34.117737)"/>
+
+  <!-- monitor frame (from org.xfce.ScreenSaver.svg) -->
+  <path d="M 12,16 C 9.784,16 8,17.7823 8,20.0014 V 89.9986 A 4.04,3.939 0 0 0 12,94 h 104 c 2.216,0 4,-1.7862 4,-4.0014 V 20.0014 A 4.04,3.939 0 0 0 116,16 Z" fill="#bcc5ca"/>
+  <path d="m 12,12 c -2.216,0 -4,1.784 -4,4 v 72 c 0,2.216 1.784,4 4,4 h 104 c 2.216,0 4,-1.784 4,-4 V 16 c 0,-2.216 -1.784,-4 -4,-4 z" fill="#d1d7db"/>
+  <path d="M 11,15 H 117 V 89 H 11 Z" fill="#344958"/>
+  <path d="M 14,18 H 114 V 86 H 14 Z" fill="#18262f"/>
+
+  <!-- screen -->
+  <rect x="14" y="18" width="100" height="68" fill="#00aade"/>
+
+  <!-- light / dark style window -->
+  <rect x="26" y="29" width="76" height="50" rx="4" fill="#000" opacity=".25"/>
+  <g clip-path="url(#win)">
+    <!-- light half -->
+    <rect x="26" y="27" width="76" height="50" fill="#ffffff"/>
+    <rect x="26" y="27" width="76" height="9" fill="#ebebed"/>
+    <rect x="32" y="42" width="30" height="4" rx="2" fill="#c0bfbc"/>
+    <rect x="32" y="50" width="22" height="4" rx="2" fill="#c0bfbc"/>
+    <rect x="32" y="62" width="18" height="8" rx="3" fill="#3584e4"/>
+    <!-- dark half -->
+    <g clip-path="url(#darkhalf)">
+      <rect x="26" y="27" width="76" height="50" fill="#353535"/>
+      <rect x="26" y="27" width="76" height="9" fill="#242424"/>
+      <rect x="32" y="42" width="30" height="4" rx="2" fill="#77767b"/>
+      <rect x="32" y="50" width="22" height="4" rx="2" fill="#77767b"/>
+      <rect x="76" y="62" width="18" height="8" rx="3" fill="#78aeed"/>
+    </g>
+    <circle cx="96" cy="31.5" r="2.2" fill="#9a9996"/>
+  </g>
+</svg>
